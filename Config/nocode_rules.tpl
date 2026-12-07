@@ -23,3 +23,4 @@ IP-CIDR,106.75.214.133/32
 IP-CIDR,198.18.12.112/22
 DOMAIN-SUFFIX,wxgongkaike.com
 DOMAIN,api.weixin.qq.com
+DOMAIN-SUFFIX,nocodetech.cn
